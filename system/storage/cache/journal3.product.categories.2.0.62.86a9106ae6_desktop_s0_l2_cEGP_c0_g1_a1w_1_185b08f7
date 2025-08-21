@@ -1,0 +1,23 @@
+<?php $val = array (
+  'category_id' => '62',
+  'parent_id' => '0',
+  'title' => 'اجهزه كهرباية',
+  'items' => 
+  array (
+  ),
+  'classes' => 
+  array (
+    0 => 'menu-item menu-item-c62',
+    'dropdown' => 
+    array (
+    ),
+  ),
+  'link' => 
+  array (
+    'href' => 'http://localhost/shop3/index.php?route=product/category&amp;path=62',
+    'total' => '1',
+    'classes' => 
+    array (
+    ),
+  ),
+);

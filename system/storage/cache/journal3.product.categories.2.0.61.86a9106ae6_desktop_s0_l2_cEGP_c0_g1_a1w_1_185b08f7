@@ -1,0 +1,23 @@
+<?php $val = array (
+  'category_id' => '61',
+  'parent_id' => '0',
+  'title' => 'ديكور',
+  'items' => 
+  array (
+  ),
+  'classes' => 
+  array (
+    0 => 'menu-item menu-item-c61',
+    'dropdown' => 
+    array (
+    ),
+  ),
+  'link' => 
+  array (
+    'href' => 'http://localhost/shop3/index.php?route=product/category&amp;path=61',
+    'total' => '1',
+    'classes' => 
+    array (
+    ),
+  ),
+);

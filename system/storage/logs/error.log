@@ -1,0 +1,4 @@
+2025-08-16 9:11:46 - PHP Warning:  fopen(E:/server/htdocs/shop3/system/storage/cache/cache.store.1755339106): Failed to open stream: No such file or directory in E:\server\htdocs\shop3\system\storage\modification\system\library\cache\file.php on line 28
+2025-08-18 17:59:11 - PHP Unknown:  Required parameter $store_id follows optional parameter $product_ids in E:\server\htdocs\shop3\admin\model\extension\advertise\google.php on line 341
+2025-08-18 17:59:11 - PHP Unknown:  Required parameter $store_id follows optional parameter $data in E:\server\htdocs\shop3\admin\model\extension\advertise\google.php on line 413
+2025-08-18 17:59:11 - PHP Warning:  googleshopping\Googleshopping::integer(): Argument #1 ($product_id) must be passed by reference, value given in E:\server\htdocs\shop3\system\library\googleshopping\googleshopping.php on line 583

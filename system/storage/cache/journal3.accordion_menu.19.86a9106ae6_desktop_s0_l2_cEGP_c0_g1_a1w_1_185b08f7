@@ -1,0 +1,297 @@
+<?php $val = array (
+  'css' => '.accordion-menu-19.accordion-menu > .j-menu > li.accordion-menu-item li>a::before{content:\'\\e93f\' !important;font-family:icomoon !important;font-size:12px;margin-left:5px}.accordion-menu-19.accordion-menu .j-menu .dropdown>a>.count-badge{margin-left:5px}.accordion-menu-19.accordion-menu .j-menu .dropdown>a>.count-badge+.open-menu+.menu-label{margin-right:0}.accordion-menu-19.accordion-menu .j-menu .dropdown>a::after{display:none}.accordion-menu-19.accordion-menu .j-menu>li>a{font-size:13px;color:rgba(109, 118, 125, 1);font-weight:700;text-transform:uppercase;padding:6px;padding-left:0px;padding-right:0px}.desktop .accordion-menu-19.accordion-menu .j-menu > li:hover > a, .accordion-menu-19.accordion-menu .j-menu>li.active>a{color:rgba(218, 10, 34, 1)}.accordion-menu-19.accordion-menu .j-menu>li.open>a{color:rgba(218, 10, 34, 1)}.accordion-menu-19.accordion-menu .j-menu .links-text{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.accordion-menu-19.accordion-menu .j-menu>li>a::before{margin-left:8px}.accordion-menu-19.accordion-menu .j-menu a .count-badge{display:none;position:relative}.accordion-menu-19 .open-menu i::before{content:\'\\eba1\' !important;font-family:icomoon !important;font-size:16px;right:5px}.accordion-menu-19 .open-menu[aria-expanded=\'true\'] i::before{content:\'\\eb86\' !important;font-family:icomoon !important;font-size:16px;right:5px}.accordion-menu-19.accordion-menu .j-menu .j-menu .dropdown>a>.count-badge{margin-left:5px}.accordion-menu-19.accordion-menu .j-menu .j-menu .dropdown>a>.count-badge+.open-menu+.menu-label{margin-right:0}.accordion-menu-19.accordion-menu .j-menu .j-menu .dropdown>a::after{display:none}.accordion-menu-19.accordion-menu .j-menu .j-menu>li>a{font-size:14px;font-weight:400;text-transform:none;padding:5px}.desktop .accordion-menu-19.accordion-menu .j-menu .j-menu > li:hover > a, .accordion-menu-19.accordion-menu .j-menu .j-menu>li.active>a{color:rgba(218, 10, 34, 1)}.accordion-menu-19.accordion-menu .j-menu .j-menu>li.open>a{color:rgba(218, 10, 34, 1)}.accordion-menu-19.accordion-menu .j-menu .j-menu .links-text{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.accordion-menu-19.accordion-menu .j-menu .j-menu>li>a::before{margin-left:8px}.accordion-menu-19.accordion-menu .j-menu .j-menu a .count-badge{display:none;position:relative}.accordion-menu-19 .j-menu > li > div .j-menu>li>a{padding-right:5px !important}.accordion-menu-19 .j-menu > li > div .j-menu>li>div>.j-menu>li>a{padding-right:12px !important}.accordion-menu-19 .j-menu > li > div .j-menu>li>div>.j-menu>li>div>.j-menu>li>a{padding-right:20px !important}.accordion-menu-19 .j-menu > li > div .j-menu>li>div>.j-menu>li>div>.j-menu>li>div>.j-menu>li>a{padding-right:28px !important}.accordion-menu-19 .j-menu .accordion-menu-item-1>a{font-size:17px !important;font-weight:700 !important}.accordion-menu-19 .j-menu .accordion-menu-item-2>a{font-size:17px !important;font-weight:700 !important}.accordion-menu-19 .j-menu .accordion-menu-item-3>a{font-size:17px !important;font-weight:700 !important}.accordion-menu-19 .j-menu .accordion-menu-item-4>a{font-size:17px !important;font-weight:700 !important}.accordion-menu-19 .j-menu .accordion-menu-item-5>a{font-size:17px !important;font-weight:700 !important}.accordion-menu-19 .j-menu .accordion-menu-item-6>a{font-size:17px !important;font-weight:700 !important}.accordion-menu-19 .j-menu .accordion-menu-item-7>a{font-size:17px !important;font-weight:700 !important}.accordion-menu-19 .j-menu .accordion-menu-item-8>a{font-size:17px !important;font-weight:700 !important}.accordion-menu-19 .j-menu .accordion-menu-item-9>a{font-size:17px !important;font-weight:700 !important}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'schedule' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'title' => 'All Categories',
+    'status' => true,
+    'id' => 'accordion-menu-68a479498f907',
+    'module_id' => 19,
+    'classes' => 
+    array (
+      0 => 'accordion-menu',
+      1 => 'accordion-menu-19',
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'اواني طبخ وحلل',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '59',
+          'href' => 'http://localhost/shop3/index.php?route=product/category&amp;path=59',
+          'name' => 'اواني طبخ وحلل ',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'accordion-menu-item',
+          2 => 'accordion-menu-item-1',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        'title' => 'رفايع',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '60',
+          'href' => 'http://localhost/shop3/index.php?route=product/category&amp;path=60',
+          'name' => 'رفايع',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'accordion-menu-item',
+          2 => 'accordion-menu-item-2',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'title' => 'ديكور',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '61',
+          'href' => 'http://localhost/shop3/index.php?route=product/category&amp;path=61',
+          'name' => 'ديكور',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'accordion-menu-item',
+          2 => 'accordion-menu-item-3',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      4 => 
+      array (
+        'title' => 'اجهزه كهرباية',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '62',
+          'href' => 'http://localhost/shop3/index.php?route=product/category&amp;path=62',
+          'name' => 'اجهزه كهرباية',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'accordion-menu-item',
+          2 => 'accordion-menu-item-4',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      5 => 
+      array (
+        'title' => 'التخزين والتنظيم',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '63',
+          'href' => 'http://localhost/shop3/index.php?route=product/category&amp;path=63',
+          'name' => 'التخزين والتنظيم ',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'accordion-menu-item',
+          2 => 'accordion-menu-item-5',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      6 => 
+      array (
+        'title' => 'اطباق بالقطعه',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '64',
+          'href' => 'http://localhost/shop3/index.php?route=product/category&amp;path=64',
+          'name' => 'اطباق بالقطعه',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'accordion-menu-item',
+          2 => 'accordion-menu-item-6',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      7 => 
+      array (
+        'title' => 'بورسلين',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '65',
+          'href' => 'http://localhost/shop3/index.php?route=product/category&amp;path=65',
+          'name' => 'بورسلين',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'accordion-menu-item',
+          2 => 'accordion-menu-item-7',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      8 => 
+      array (
+        'title' => 'اكواب زجاجيه',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '66',
+          'href' => 'http://localhost/shop3/index.php?route=product/category&amp;path=66',
+          'name' => 'اكواب زجاجية',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'accordion-menu-item',
+          2 => 'accordion-menu-item-8',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+      9 => 
+      array (
+        'title' => 'عروض الاسبوع',
+        'link' => 
+        array (
+          'type' => 'category',
+          'id' => '67',
+          'href' => 'http://localhost/shop3/index.php?route=product/category&amp;path=67',
+          'name' => 'عروض الاسبوع',
+          'total' => NULL,
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+          ),
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'accordion-menu-item',
+          2 => 'accordion-menu-item-9',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);

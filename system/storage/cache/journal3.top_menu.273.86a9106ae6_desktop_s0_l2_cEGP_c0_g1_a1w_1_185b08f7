@@ -1,0 +1,58 @@
+<?php $val = array (
+  'css' => '.top-menu-273 .j-menu li.top-menu-item-1>a::before{content:\'\\eaa7\' !important;font-family:icomoon !important}.top-menu-273>ul>.top-menu-item-1>a{text-align:right}.top-menu-273>ul>.top-menu-item-1>a>.links-text{display:block}.top-menu-273 > ul > .top-menu-item-1 > a .count-badge{position:relative}',
+  'fonts' => 
+  array (
+  ),
+  'settings' => 
+  array (
+    'scheduledStatus' => 
+    array (
+      'from' => '',
+      'to' => '',
+      'between' => true,
+    ),
+    'status' => true,
+    'id' => 'top-menu-68a4794455a56',
+    'module_id' => 273,
+    'classes' => 
+    array (
+      0 => 'top-menu',
+      1 => 'top-menu-273',
+    ),
+    'items' => 
+    array (
+      1 => 
+      array (
+        'title' => 'Wishlist',
+        'link' => 
+        array (
+          'type' => 'page',
+          'id' => '',
+          'href' => 'http://localhost/shop3/index.php?route=account/wishlist',
+          'name' => '',
+          'total' => '{{ $wishlist }}',
+          'attrs' => 
+          array (
+          ),
+          'classes' => 
+          array (
+            0 => 'wishlist-badge',
+          ),
+        ),
+        'classes' => 
+        array (
+          0 => 'menu-item',
+          1 => 'top-menu-item',
+          2 => 'top-menu-item-1',
+          'multi-level' => false,
+          'dropdown' => false,
+          'drop-menu' => false,
+          'icon-only' => false,
+        ),
+        'items' => 
+        array (
+        ),
+      ),
+    ),
+  ),
+);
